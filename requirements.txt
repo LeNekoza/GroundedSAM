@@ -1,0 +1,22 @@
+transformers
+accelerate
+bitsandbytes 
+timm 
+matplotlib
+tiktoken
+einops 
+transformers_stream_generator
+Pillow
+segment-anything 
+opencv-python
+scipy
+
+
+# Optional - CUDA specific PyTorch installation commands
+
+# For RTX 3060 - CUDA 12.6, download the appropriate PyTorch wheel from https://pytorch.org/get-started/locally/ 
+
+# pip uninstall torch torchvision -y
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+
